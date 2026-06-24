@@ -1,0 +1,28 @@
+## --- Сборка C# и .NET (Visual Studio / Rider) ---
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.rider/
+
+## --- Специфичное для Lethal Company ---
+# Исключаем локальные оригинальные DLL игры, если вы копируете их в проект
+Assembly-CSharp.dll
+MMHOOK_Assembly-CSharp.dll
+
+# Исключаем зависимости, которые должны скачиваться через NuGet или менеджер зависимостей
+BepInEx/
+Thunderstore/
+
+## --- Локальные файлы конфигурации ---
+# Сюда можно сохранять пути к вашей папке с игрой для авто-копирования мода при сборке
+*.user.props
+local.props
+
+## --- Системные файлы ---
+.DS_Store
+Thumbs.db
